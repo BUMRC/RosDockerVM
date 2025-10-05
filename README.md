@@ -27,6 +27,6 @@ In one terminal, and in the other,
 ros2 run demo_nodes_cpp listener
 ```
 
-If both terminals display the same message, congratulations, you have successfully installed ros!
+If both terminals display the same messages, congratulations, you have successfully installed ros!
 
 Now, we can start working on trying to implement the simulation. 
